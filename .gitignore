@@ -1,0 +1,6 @@
+node_modules
+.env
+#ignore contents of uploads/stimuli folder
+backend/uploads/stimuli/*
+#but keep the folder itself
+!backend/uploads/stimuli/.gitkeep
