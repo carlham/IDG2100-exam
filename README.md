@@ -10,6 +10,7 @@ After Monday, May 12, the pdf on Blackboard will not be updated anymore.
 Welcome to our quiz management system! This system is built on the MERN stack. 
 
 # Contributors
+[Carl Kristian Hammerich](https://github.com/carlham),
 [Jakub Olszewski](https://github.com/Jakubo0451), 
 [Sander Vinkler Bach](https://github.com/SanderK2)
 
