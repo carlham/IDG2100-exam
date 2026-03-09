@@ -4,3 +4,4 @@ node_modules
 backend/uploads/stimuli/*
 #but keep the folder itself
 !backend/uploads/stimuli/.gitkeep
+.DS_Store
