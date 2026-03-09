@@ -9,6 +9,11 @@ After Monday, May 12, the pdf on Blackboard will not be updated anymore.
 # AI Literacy Quiz/Quiz management system
 Welcome to our quiz management system! This system is built on the MERN stack. 
 
+# Contributors
+[Jakub Olszewski](https://github.com/Jakubo0451), 
+[Sander Vinkler Bach](https://github.com/SanderK2)
+
+
 ## How to use the system
 
 First you want to make sure you have everything installed. This includes, node.js, npm and have mongodb running locally. 
